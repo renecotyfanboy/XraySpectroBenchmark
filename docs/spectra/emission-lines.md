@@ -34,6 +34,10 @@ interval and prevents label switching between lines.
 
 ## Loading
 
+The spectra and responses come from the [`data`](https://github.com/renecotyfanboy/XraySpectroBenchmark/tree/main/data) folder of the repository:
+`opt_spectrum_with_<N>_lines.pha` for $N =$ [0](https://github.com/renecotyfanboy/XraySpectroBenchmark/raw/main/data/opt_spectrum_with_0_lines.pha), [3](https://github.com/renecotyfanboy/XraySpectroBenchmark/raw/main/data/opt_spectrum_with_3_lines.pha), [6](https://github.com/renecotyfanboy/XraySpectroBenchmark/raw/main/data/opt_spectrum_with_6_lines.pha), [9](https://github.com/renecotyfanboy/XraySpectroBenchmark/raw/main/data/opt_spectrum_with_9_lines.pha), [12](https://github.com/renecotyfanboy/XraySpectroBenchmark/raw/main/data/opt_spectrum_with_12_lines.pha), [15](https://github.com/renecotyfanboy/XraySpectroBenchmark/raw/main/data/opt_spectrum_with_15_lines.pha), [18](https://github.com/renecotyfanboy/XraySpectroBenchmark/raw/main/data/opt_spectrum_with_18_lines.pha), [21](https://github.com/renecotyfanboy/XraySpectroBenchmark/raw/main/data/opt_spectrum_with_21_lines.pha), [24](https://github.com/renecotyfanboy/XraySpectroBenchmark/raw/main/data/opt_spectrum_with_24_lines.pha), [27](https://github.com/renecotyfanboy/XraySpectroBenchmark/raw/main/data/opt_spectrum_with_27_lines.pha), [30](https://github.com/renecotyfanboy/XraySpectroBenchmark/raw/main/data/opt_spectrum_with_30_lines.pha),
+[`new_athena_xifu_mar_v2_4eV_gaussian.rmf`](https://github.com/renecotyfanboy/XraySpectroBenchmark/raw/main/data/new_athena_xifu_mar_v2_4eV_gaussian.rmf) and [`new_athena_xifu_mar_v2_no_filter.arf`](https://github.com/renecotyfanboy/XraySpectroBenchmark/raw/main/data/new_athena_xifu_mar_v2_no_filter.arf).
+
 === "PyXspec and bsixsa"
 
     The spectrum with `N_LINES` lines is loaded with the true model, and the priors are written as

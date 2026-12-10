@@ -37,6 +37,10 @@ The other abundances are frozen at 1.
 
 ## Loading with PyXspec and bsixsa
 
+The spectrum and responses come from the [`data`](https://github.com/renecotyfanboy/XraySpectroBenchmark/tree/main/data) folder of the repository:
+[`opt_tycho_fakeit.pha`](https://github.com/renecotyfanboy/XraySpectroBenchmark/raw/main/data/opt_tycho_fakeit.pha), [`new_athena_xifu_mar_v2_4eV_gaussian.rmf`](https://github.com/renecotyfanboy/XraySpectroBenchmark/raw/main/data/new_athena_xifu_mar_v2_4eV_gaussian.rmf) and
+[`new_athena_xifu_mar_v2_no_filter.arf`](https://github.com/renecotyfanboy/XraySpectroBenchmark/raw/main/data/new_athena_xifu_mar_v2_no_filter.arf).
+
 The spectrum is loaded with the true model, and the priors are written as
 [bsixsa](https://bsixsa.rtfd.io/) entries, to pass to `bsixsa.Solver`.
 

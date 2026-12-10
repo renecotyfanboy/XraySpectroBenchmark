@@ -17,6 +17,8 @@ The benchmark uses three synthetic spectra, simulated for the *NewAthena* X-IFU:
 - Fitted with the C-statistic in the 0.5–10 keV band.
 - Abundances from [Wilms et al. (2000)](https://doi.org/10.1086/317016), cross-sections from
   [Verner et al. (1996)](https://doi.org/10.1086/177435), AtomDB 3.1.3 for the plasma models.
+- The spectra and both responses are in the [`data`](https://github.com/renecotyfanboy/XraySpectroBenchmark/tree/main/data) folder of the GitHub repository, stored
+  with Git LFS.
 
 ## Priors
 
